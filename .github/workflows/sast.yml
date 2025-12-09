@@ -26,7 +26,7 @@ jobs:
         go-version: '1.25.3'
 
     - name: Run gosec
-      uses: securego/gosec@6b2e6e45a67c8d5e995d849712cd8e895511e495
+      uses: securego/gosec@41f28e209a74be7102c923314ab604db2b1adb62
       with:
         args: './...'
 
